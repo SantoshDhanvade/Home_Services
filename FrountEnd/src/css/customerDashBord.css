@@ -1,0 +1,185 @@
+#customerd {
+    padding: 20px;
+    background-color: #232020;
+    min-height: 100vh;
+}
+
+#ServiceSection {
+    margin-bottom: 40px;
+}
+
+#ServiceHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    padding: 0 10px;
+}
+
+#CategoryTitle {
+    font-size: 22px;
+    color: #4caf50;
+    margin: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#ArrowButtons {
+    display: flex;
+    gap: 10px;
+    visibility: hidden;
+}
+
+#ArrowButtons.show {
+    visibility: visible;
+}
+
+#ScrollLeft, #ScrollRight {
+    background: #2c2c2c;
+    border: 1px solid #444;
+    color: #fff;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: all 0.2s ease;
+}
+
+#ScrollLeft:hover, #ScrollRight:hover {
+    background: #4caf50;
+    border-color: #4caf50;
+}
+
+#ScrollLeft:disabled, #ScrollRight:disabled {
+    opacity: 0.3;
+    cursor: default;
+    background: #2c2c2c;
+    border-color: #444;
+}
+
+#ProvidersRow {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 10px 5px 20px 5px;
+    scroll-behavior: smooth;
+}
+
+#ProvidersRow::-webkit-scrollbar {
+    display: none;
+}
+
+#ProviderCard {
+    flex: 0 0 auto;
+    width: 280px;
+    background: #2c2c2c;
+    border-radius: 12px;
+    padding: 12px;
+    color: #f5f5f5;
+    border: 1px solid #3a3a3a;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ProviderCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px #333333;
+    border-color: #4caf50;
+}
+
+#ProviderThumb img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+#ProviderBody {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex-grow: 1;
+}
+
+#ProviderName {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#ProviderDetail {
+    font-size: 13px;
+    color: #aaa;
+    margin: 0;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 38px;
+}
+
+#ProviderMeta {
+    color: #ffc107;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+#CardActions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid #444;
+}
+
+#DetailBtn,
+#BookBtn {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 1px solid #444;
+    transition: all 0.3s ease;
+}
+
+#DetailBtn:hover,
+#BookBtn:hover {
+    background-color: #4caf50;
+    border-color: #4caf50;
+    color: white;
+    box-shadow: 0 2px 8px rgba(76, 175, 80, 0.4);
+}
+
+@media (max-width: 900px) {
+    #ProviderCard { width: 240px; }
+    #ProviderThumb img { height: 130px; }
+    #DetailBtn, #BookBtn { font-size: 12px; }
+}
+
+@media (max-width: 600px) {
+    #ProviderCard { width: 200px; }
+    #ProviderThumb img { height: 110px; }
+    #CategoryTitle { font-size: 18px; }
+    #CardActions { gap: 6px; }
+}

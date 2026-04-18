@@ -1,0 +1,426 @@
+
+body {
+  background-color: #1e1e1e;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+#register {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #2c2c2c;
+  border: 2px solid #444;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(191, 223, 192, 0.6);
+  color: #f5f5f5;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+#register h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+#register h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+/* Radio Buttons */
+#role-select {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+#register label {
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+#register input[type="radio"] {
+  margin-right: 8px;
+  accent-color: #4caf50;
+  transform: scale(1.2);
+}
+
+/* Form Styles */
+form {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="tel"],
+form select,
+textarea {
+  width: 100%;
+  max-width: 400px;
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  border: 1px solid #666;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 14px;
+  box-shadow: inset 0.5px 4px 6px rgb(245, 140, 35);
+  font-family: inherit;
+}
+
+#emailverify {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 400px; /* Optional: keeps the form from getting too wide */
+  margin: 0 auto;
+}
+
+/* The OTP Input field */
+.verify[type="text"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 8px; 
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.verify[type="text"]:focus {
+  border-color: #007bff; 
+}
+
+button.verify {
+  background: #007bff;
+  color: white;
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: normal; 
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button.verify:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+button.verify:disabled {
+  background: #a3a2a2;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+#resend {
+  margin-top: 15px;
+  text-align: center;
+  font-family: sans-serif;
+  color: #666;
+}
+
+#resend button {
+  background: none;
+  border: none;
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 5px;
+  font-size: 14px;
+}
+
+form input::placeholder, textarea::placeholder {
+  color: #000;
+  font-weight: bold;
+}
+
+form input:focus,
+form select:focus,
+textarea:focus {
+  border-color: #4caf50;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.6);
+}
+
+#profile-upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+#profile-upload-section > div {
+  width: 110px !important;
+  height: 110px !important;
+  border-radius: 50%;
+  background-color: #3a3a3a;
+  border: 3px solid #4caf50;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+#profile-upload-section > div:hover {
+  transform: scale(1.05);
+  border-color: #45a049;
+}
+
+#profile-upload-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#profile-icon {
+  font-size: 45px;
+  color: #888;
+}
+
+#profile-upload-section label {
+  cursor: pointer;
+  color: #4caf50;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: underline;
+  padding: 8px 15px;
+  border: 1px dashed #4caf50;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  margin: 0 !important;
+}
+
+#profile-upload-section label:hover {
+  background-color: rgba(76, 175, 80, 0.1);
+  color: #fff;
+}
+
+#hidden-file-input {
+    display: none;
+}
+
+/* Services */
+#services-section {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+#category-group {
+  margin: 15px 0;
+  padding: 15px;
+  background: #2c2c2c;
+  border: 1px solid #555;
+  border-radius: 8px;
+}
+
+#category-group strong {
+  display: block;
+  margin-bottom: 12px;
+  color: #4caf50;
+  font-size: 16px;
+}
+
+#service-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+#service-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #3a3a3a;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  border: 1px solid #444;
+  transition: background 0.2s;
+}
+
+#service-label:hover {
+    background: #444;
+}
+
+#service-label input[type="checkbox"] {
+  accent-color: #4caf50;
+  margin: 0;
+}
+
+/* Selected Summary */
+#selected-services-summary {
+  background-color: #252525;
+  border: 1px solid #4caf50;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 20px auto;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 600px;
+}
+
+#selected-services-summary h3 {
+  color: #4caf50;
+  margin-top: 0;
+  font-size: 16px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#summary-category {
+  margin-bottom: 12px;
+}
+
+#summary-category strong {
+  display: block;
+  color: #bbb;
+  font-size: 13px;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+#summary-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+#service-tag {
+  background-color: #3a3a3a;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #555;
+  display: inline-block;
+}
+
+/* Location Selects */
+#location-select {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#location-select label {
+    width: 100%;
+    max-width: 400px;
+    text-align: left;
+    margin-bottom: 5px;
+    color: #ddd;
+}
+
+/* Actions & Buttons */
+#actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+  display: inline-block;
+  padding: 12px 25px;
+  min-width: 120px;
+  border: none;
+  border-radius: 6px;
+  background-color: #4caf50;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+/* Login Redirect Section */
+#login-redirect {
+    margin-top: 30px;
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    width: 100%;
+}
+
+#login-redirect p {
+    font-size: 16px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+#empty {
+  height: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #register {
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+  }
+  
+  #role-select {
+      gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  #actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin: 0;
+  }
+}

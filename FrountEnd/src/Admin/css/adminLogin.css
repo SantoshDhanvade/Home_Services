@@ -1,0 +1,123 @@
+#admin-Login {
+    width: 100%;
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #2c2c2c;
+    border: 2px solid #444;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(166, 162, 162, 0.5);
+    color: #f5f5f5;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+#ad-login {
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    color: #4caf50; 
+    border-bottom: 1px solid #444;
+    padding-bottom: 15px;
+    width: 100%;
+    font-weight: bold;
+}
+
+#admin-Login h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: 100%;
+}
+
+#admin-Login input {
+    width: 100%;
+    display: block;
+    margin: 15px auto;
+    padding: 14px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #090909;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box; 
+}
+
+#admin-Login input::placeholder {
+    color: #2f2b2b;
+    font-weight: bold;
+}
+
+#admin-Login input:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+}
+
+#admin-Login button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-transform: uppercase;
+}
+
+#admin-Login button:hover {
+    background-color: #45a049;
+}
+
+#admin-Login button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+
+#admin-Login .error {
+    color: #ff5252;
+    margin-top: 15px;
+    font-weight: bold;
+    background-color: rgba(244, 67, 54, 0.1);
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ff5252;
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+    #admin-Login {
+        width: 90%;
+        margin: 20px auto;
+        padding: 20px;
+    }
+
+    #ad-login {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    #admin-Login input {
+        padding: 12px;
+    }
+
+    #admin-Login button {
+        padding: 12px;
+        font-size: 15px;
+    }
+}

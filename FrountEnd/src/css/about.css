@@ -1,0 +1,29 @@
+/* About & Contact Main Container */
+.about-main-container {
+    margin: 40px auto;
+    padding: 30px 20px;
+    background: #23272b;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+    color: #f5f5f5;
+    max-width: 800px;
+}
+.about-section, .contact-section {
+    margin-bottom: 24px;
+}
+.about-section h2, .contact-section h2 {
+    color: #4caf50;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+.about-section p, .contact-section p {
+    color: #e0e0e0;
+    font-size: 1.08rem;
+    line-height: 1.7;
+    margin: 0;
+}
+.contact-section a {
+    color: #4caf50;
+    text-decoration: underline;
+    word-break: break-all;
+}

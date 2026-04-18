@@ -1,0 +1,119 @@
+body {
+    background-color: #121212;
+    margin: 0;
+    padding-top: 100px;
+    font-family: sans-serif;
+}
+
+#adminNav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1000px;
+    height: 70px;
+    padding: 0 20px;
+    background-color: #3b3737;
+    border-radius: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-sizing: border-box;
+}
+
+#adminNav a {
+    color: #4caf50;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 8px 14px;
+    margin: 0 6px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+#adminNav a:hover {
+    background-color: rgba(76, 175, 80, 0.15);
+    color: #81c784;
+    transform: scale(1.06);
+}
+
+#adminNav a:active {
+    color: #ffc107;
+}
+
+#adminNav a.active,
+#adminNav a.active:hover,
+#adminNav a[aria-current="page"],
+#adminNav a[aria-current="true"] {
+    background-color: #4caf50 !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.4) !important;
+}
+
+#adminNav button {
+    padding: 8px 16px;
+    margin-left: 6px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+#adminNav button:hover {
+    background-color: #c82333;
+    transform: scale(1.04);
+}
+
+@media (max-width: 900px) {
+    #adminNav {
+        height: 80px;
+        padding: 0 20px;
+    }
+    
+    #adminNav a {
+        font-size: 16px;
+    }
+    
+    #adminNav button {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    #adminNav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 12px;
+        border-radius: 20px;
+        top: 10px;
+    }
+    
+    #adminNav a {
+        flex: 0 0 auto;
+        justify-content: center;
+        font-size: 16px;
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    
+    #adminNav button {
+        margin-left: 0;
+        width: 100%;
+    }
+}

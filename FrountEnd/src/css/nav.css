@@ -1,0 +1,213 @@
+/* --- Navigation Bar --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    
+    /* Fixed Floating Position */
+    position: fixed;
+    top: 10px; /* Floating gap from top */
+    left: 50%;
+    transform: translateX(-50%);
+    
+    /* Sizing */
+    width: 95%; 
+    max-width: 1200px;
+    height: 90px; 
+    padding: 0 25px;
+    
+    /* Visuals */
+    background-color: #3b3737;
+    border-radius: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    
+    /* Glassmorphism Effect */
+    backdrop-filter: blur(10px); 
+}
+
+/* --- Brand Name (Section 1: 30%) --- */
+#homeservice {
+    text-decoration: none;
+    color: #333;
+    font-size: 28px; 
+    font-weight: 900;
+    letter-spacing: -0.5px;
+    background: linear-gradient(90deg, #ccc 0%, #fff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    white-space: nowrap;
+    flex: 0 0 30%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    transition: transform 0.3s ease;
+}
+
+#homeservice:hover {
+    transform: scale(1.02);
+}
+
+/* --- Search Bar (Section 2: 33%) --- */
+
+/* --- Search Bar (Section 2: 30%) --- */
+.search-container {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    min-width: 180px;
+    flex: 0 0 30%;
+    display: flex;
+    align-items: center;
+}
+
+#search {
+    width: 100%;
+    padding: 14px 22px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #555;
+    border: 2px solid transparent;
+    border-radius: 50px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#search:focus {
+    background-color: #fff;
+    color: #333;
+    border-color: #4caf50;
+    box-shadow: 0 0 0 4px rgba(76, 175, 80, 0.2);
+}
+
+#search::placeholder {
+    color: #bbb;
+}
+
+/* Suggestions Dropdown */
+.suggestions {
+    position: absolute;
+    top: 115%;
+    left: 0;
+    right: 0;
+    background: #444;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    padding: 5px 0;
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 2000;
+    border: 1px solid #555;
+}
+
+.suggestions li {
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #fff;
+    border-bottom: 1px solid #555;
+    text-align: left;
+}
+
+.suggestions li:hover {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+/* --- Nav Links & Buttons (Section 3: 33%) --- */
+/* --- Nav Links & Buttons (Section 3: 40%) --- */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    flex: 0 0 38%;
+    flex-wrap: nowrap;
+}
+
+.nav-links a, .nav-link-btn {
+    text-decoration: none;
+    color: #4caf50;
+    font-size: 18px;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.3s ease, transform 0.2s ease;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.nav-links a:hover, .nav-link-btn:hover {
+    color: #81c784;
+    transform: scale(1.08);
+    background: rgba(76, 175, 80, 0.1);
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: #ff5252 !important; 
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+    color: #ff1744 !important;
+    transform: scale(1.08); 
+    background: rgba(255, 82, 82, 0.1);
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 900px) {
+    nav {
+        height: 80px;
+        padding: 0 20px;
+    }
+    #homeservice {
+        font-size: 24px;
+    }
+    #search {
+        font-size: 15px;
+        padding: 12px 20px;
+    }
+    .nav-links a, .nav-link-btn, .logout-btn {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 12px;
+        border-radius: 20px;
+        top: 10px;
+    }
+
+    #homeservice {
+        flex: 0 0 100%;
+        justify-content: center;
+        font-size: 22px;
+    }
+
+    .search-container {
+        flex: 0 0 100%;
+    }
+
+    .nav-links {
+        flex: 0 0 100%;
+        justify-content: center;
+        gap: 10px;
+    }
+}
